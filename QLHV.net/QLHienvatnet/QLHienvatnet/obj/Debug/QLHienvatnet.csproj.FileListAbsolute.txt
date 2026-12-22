@@ -1,0 +1,55 @@
+D:\TT1D23\bai tap\.net nâng cao\QLHienvatnet\QLHienvatnet\bin\Debug\QLHienvatnet.exe.config
+D:\TT1D23\bai tap\.net nâng cao\QLHienvatnet\QLHienvatnet\bin\Debug\QLHienvatnet.exe
+D:\TT1D23\bai tap\.net nâng cao\QLHienvatnet\QLHienvatnet\bin\Debug\QLHienvatnet.pdb
+D:\TT1D23\bai tap\.net nâng cao\QLHienvatnet\QLHienvatnet\obj\Debug\QLHienvatnet.csproj.AssemblyReference.cache
+D:\TT1D23\bai tap\.net nâng cao\QLHienvatnet\QLHienvatnet\obj\Debug\QLHienvatnet.Properties.Resources.resources
+D:\TT1D23\bai tap\.net nâng cao\QLHienvatnet\QLHienvatnet\obj\Debug\QLHienvatnet.csproj.GenerateResource.cache
+D:\TT1D23\bai tap\.net nâng cao\QLHienvatnet\QLHienvatnet\obj\Debug\QLHienvatnet.csproj.CoreCompileInputs.cache
+D:\TT1D23\bai tap\.net nâng cao\QLHienvatnet\QLHienvatnet\obj\Debug\QLHienvatnet.exe
+D:\TT1D23\bai tap\.net nâng cao\QLHienvatnet\QLHienvatnet\obj\Debug\QLHienvatnet.pdb
+D:\TT1D23\bai tap\.net nâng cao\QLHienvatnet\QLHienvatnet\obj\Debug\QLHienvatnet.Forms.FrmHienVatChiTiet.resources
+C:\Users\PC\AppData\Local\Temp\ql_build_verify\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_verify\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_verify\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_verify2\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_verify2\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_verify2\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_verify3\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_verify3\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_verify3\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_verify4\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_verify4\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_verify4\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_profile_2\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_profile_2\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_profile_2\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_profile_3\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_profile_3\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_profile_3\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_report_log\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_report_log\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_report_log\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_report_ui\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_report_ui\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_report_ui\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_report_layout\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_report_layout\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_report_layout\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_report_spacing\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_report_spacing\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_report_spacing\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_report_final_ui\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_report_final_ui\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_report_final_ui\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_report_layout_fix2\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_report_layout_fix2\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_report_layout_fix2\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_report_text\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_report_text\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_report_text\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_report_header_final\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_report_header_final\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_report_header_final\QLHienvatnet.pdb
+C:\Users\PC\AppData\Local\Temp\ql_build_approve_fix\QLHienvatnet.exe.config
+C:\Users\PC\AppData\Local\Temp\ql_build_approve_fix\QLHienvatnet.exe
+C:\Users\PC\AppData\Local\Temp\ql_build_approve_fix\QLHienvatnet.pdb
